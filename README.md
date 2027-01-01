@@ -255,10 +255,10 @@
 
 <div align="center">
   <a href="./assets/stats/telemetry-light.svg#gh-light-mode-only">
-    <img src="./assets/stats/telemetry-light.svg#gh-light-mode-only" width="100%" style="max-width:1060px;" alt="Telemetry dashboard: 1,942 contributions in the last 12 months, current streak 5 days, longest streak 14 days. Languages: HTML 44%, TypeScript 36%, JavaScript 18%, Python 3%. Metrics: 1 stars, 661 commits, 48 pull requests, 0 issues." />
+    <img src="./assets/stats/telemetry-light.svg#gh-light-mode-only" width="100%" style="max-width:1060px;" alt="Telemetry dashboard: 1,940 contributions in the last 12 months, current streak 6 days, longest streak 14 days. Languages: HTML 44%, TypeScript 36%, JavaScript 18%, Python 3%. Metrics: 1 stars, 661 commits, 48 pull requests, 0 issues." />
   </a>
   <a href="./assets/stats/telemetry-dark.svg#gh-dark-mode-only">
-    <img src="./assets/stats/telemetry-dark.svg#gh-dark-mode-only" width="100%" style="max-width:1060px;" alt="Telemetry dashboard: 1,942 contributions in the last 12 months, current streak 5 days, longest streak 14 days. Languages: HTML 44%, TypeScript 36%, JavaScript 18%, Python 3%. Metrics: 1 stars, 661 commits, 48 pull requests, 0 issues." />
+    <img src="./assets/stats/telemetry-dark.svg#gh-dark-mode-only" width="100%" style="max-width:1060px;" alt="Telemetry dashboard: 1,940 contributions in the last 12 months, current streak 6 days, longest streak 14 days. Languages: HTML 44%, TypeScript 36%, JavaScript 18%, Python 3%. Metrics: 1 stars, 661 commits, 48 pull requests, 0 issues." />
   </a>
 </div>
 
@@ -281,15 +281,30 @@
 
 <!-- ACTIVITY-MATRIX:START -->
 <details open>
-<summary><b>2026 · Current Year</b> — <i>1,942 contributions · 190 active days · 62 peak/day</i></summary>
+<summary><b>2027 · Current Year</b> — <i>3 contributions · 1 active days · 3 peak/day</i></summary>
+<br>
+
+<div align="center">
+  <a href="./assets/stats/activity-2027-light.svg#gh-light-mode-only">
+    <img src="./assets/stats/activity-2027-light.svg#gh-light-mode-only" width="100%" style="max-width:1060px;" alt="Activity matrix for 2027: 3 contributions across 1 active days, peak 3 per day, longest streak 1 days." />
+  </a>
+  <a href="./assets/stats/activity-2027-dark.svg#gh-dark-mode-only">
+    <img src="./assets/stats/activity-2027-dark.svg#gh-dark-mode-only" width="100%" style="max-width:1060px;" alt="Activity matrix for 2027: 3 contributions across 1 active days, peak 3 per day, longest streak 1 days." />
+  </a>
+</div>
+
+</details>
+
+<details>
+<summary><b>2026</b> — <i>1,945 contributions · 190 active days · 62 peak/day</i></summary>
 <br>
 
 <div align="center">
   <a href="./assets/stats/activity-2026-light.svg#gh-light-mode-only">
-    <img src="./assets/stats/activity-2026-light.svg#gh-light-mode-only" width="100%" style="max-width:1060px;" alt="Activity matrix for 2026: 1,942 contributions across 190 active days, peak 62 per day, longest streak 14 days." />
+    <img src="./assets/stats/activity-2026-light.svg#gh-light-mode-only" width="100%" style="max-width:1060px;" alt="Activity matrix for 2026: 1,945 contributions across 190 active days, peak 62 per day, longest streak 14 days." />
   </a>
   <a href="./assets/stats/activity-2026-dark.svg#gh-dark-mode-only">
-    <img src="./assets/stats/activity-2026-dark.svg#gh-dark-mode-only" width="100%" style="max-width:1060px;" alt="Activity matrix for 2026: 1,942 contributions across 190 active days, peak 62 per day, longest streak 14 days." />
+    <img src="./assets/stats/activity-2026-dark.svg#gh-dark-mode-only" width="100%" style="max-width:1060px;" alt="Activity matrix for 2026: 1,945 contributions across 190 active days, peak 62 per day, longest streak 14 days." />
   </a>
 </div>
 
